@@ -176,11 +176,16 @@
             "score": 7.9,
             "date": "2026-09-28T21:25:28Z",
             "commit": "0f9707417bd53d41a319fce8bdb80dfa08b435c8"
+          },
+          {
+            "score": 7.8,
+            "date": "2026-10-26T21:26:36Z",
+            "commit": "0f9707417bd53d41a319fce8bdb80dfa08b435c8"
           }
         ],
         "current": {
-          "score": 7.8,
-          "date": "2026-10-26T21:26:36Z",
+          "score": 7.5,
+          "date": "2026-11-30T21:19:22Z",
           "commit": "0f9707417bd53d41a319fce8bdb80dfa08b435c8"
         }
       },
@@ -546,11 +551,16 @@
             "score": 7.1,
             "date": "2026-07-27T21:39:49Z",
             "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed"
+          },
+          {
+            "score": 7,
+            "date": "2026-08-31T21:23:10Z",
+            "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed"
           }
         ],
         "current": {
-          "score": 7,
-          "date": "2026-08-31T21:23:10Z",
+          "score": 6.9,
+          "date": "2026-11-30T21:19:16Z",
           "commit": "5317ebe670db2aaebc1d496eb5d33493deefb3ed"
         }
       },
@@ -748,11 +758,16 @@
             "score": 6.6,
             "date": "2026-05-25T21:42:11Z",
             "commit": "1f2a3a2037c4efe01605e064e7cc326008be7287"
+          },
+          {
+            "score": 6.5,
+            "date": "2026-07-27T21:40:22Z",
+            "commit": "1f2a3a2037c4efe01605e064e7cc326008be7287"
           }
         ],
         "current": {
-          "score": 6.5,
-          "date": "2026-07-27T21:40:22Z",
+          "score": 6.4,
+          "date": "2026-11-30T21:19:27Z",
           "commit": "1f2a3a2037c4efe01605e064e7cc326008be7287"
         }
       },
@@ -832,11 +847,16 @@
             "score": 6,
             "date": "2026-09-28T21:24:32Z",
             "commit": "1922d04b78ed575ace5499b3d6f5591f2325f70b"
+          },
+          {
+            "score": 5.9,
+            "date": "2026-10-26T21:25:22Z",
+            "commit": "1922d04b78ed575ace5499b3d6f5591f2325f70b"
           }
         ],
         "current": {
-          "score": 5.9,
-          "date": "2026-10-26T21:25:22Z",
+          "score": 5.8,
+          "date": "2026-11-30T21:18:38Z",
           "commit": "1922d04b78ed575ace5499b3d6f5591f2325f70b"
         }
       },
@@ -1029,11 +1049,16 @@
             "score": 6.8,
             "date": "2026-08-31T21:23:14Z",
             "commit": "fc0c0abd890e79c3f16b0ea9cf49551b3ee66ecb"
+          },
+          {
+            "score": 6.7,
+            "date": "2026-09-28T21:25:37Z",
+            "commit": "fc0c0abd890e79c3f16b0ea9cf49551b3ee66ecb"
           }
         ],
         "current": {
-          "score": 6.7,
-          "date": "2026-09-28T21:25:37Z",
+          "score": 6.6,
+          "date": "2026-11-30T21:19:24Z",
           "commit": "fc0c0abd890e79c3f16b0ea9cf49551b3ee66ecb"
         }
       },
@@ -1211,11 +1236,16 @@
             "score": 6.6,
             "date": "2026-09-29T07:40:11Z",
             "commit": "f41a9ec0be980f70f82a6ebc4854a2fa8eea3d99"
+          },
+          {
+            "score": 6.5,
+            "date": "2026-10-27T07:39:46Z",
+            "commit": "f41a9ec0be980f70f82a6ebc4854a2fa8eea3d99"
           }
         ],
         "current": {
-          "score": 6.5,
-          "date": "2026-10-27T07:39:46Z",
+          "score": 6.3,
+          "date": "2026-11-24T07:25:29Z",
           "commit": "f41a9ec0be980f70f82a6ebc4854a2fa8eea3d99"
         }
       },
@@ -1285,11 +1315,16 @@
             "score": 7.1,
             "date": "2026-06-29T21:44:31Z",
             "commit": "74be78a8ffad679edfe135c457ce141114d96fcc"
+          },
+          {
+            "score": 7.2,
+            "date": "2026-10-27T18:02:11Z",
+            "commit": "6e3606f2892df213e8fa738b51a36ba711e86ce8"
           }
         ],
         "current": {
-          "score": 7.2,
-          "date": "2026-10-27T18:02:11Z",
+          "score": 7,
+          "date": "2026-11-30T21:17:27Z",
           "commit": "6e3606f2892df213e8fa738b51a36ba711e86ce8"
         }
       },
@@ -1382,11 +1417,16 @@
             "score": 7.8,
             "date": "2026-08-31T21:23:20Z",
             "commit": "286b000228cacba362bfa89791c6268663f86610"
+          },
+          {
+            "score": 7.6,
+            "date": "2026-09-28T21:25:48Z",
+            "commit": "b1272e70812dbc504321eeb5a43d14b0822c150d"
           }
         ],
         "current": {
-          "score": 7.6,
-          "date": "2026-09-28T21:25:48Z",
+          "score": 7.1,
+          "date": "2026-11-30T21:20:41Z",
           "commit": "b1272e70812dbc504321eeb5a43d14b0822c150d"
         }
       },
@@ -1567,12 +1607,17 @@
             "score": 7.5,
             "date": "2026-09-28T21:25:17Z",
             "commit": "96ebea4b6cd805584fba04523773b1b918a836d7"
+          },
+          {
+            "score": 7.2,
+            "date": "2026-10-26T21:25:38Z",
+            "commit": "8947e169ae838b22cc1af198e50e370e6fc09f96"
           }
         ],
         "current": {
-          "score": 7.2,
-          "date": "2026-10-26T21:25:38Z",
-          "commit": "8947e169ae838b22cc1af198e50e370e6fc09f96"
+          "score": 7,
+          "date": "2026-11-30T21:18:48Z",
+          "commit": "30e5f8ad74e16dd7edb512cad03d1d92ce394ee0"
         }
       },
       "codemod": {
@@ -1988,12 +2033,17 @@
             "score": 7,
             "date": "2026-06-29T22:19:24Z",
             "commit": "092f3fc77f0e796519ac328c543c11cced8f2244"
+          },
+          {
+            "score": 6.9,
+            "date": "2026-09-29T00:58:00Z",
+            "commit": "092f3fc77f0e796519ac328c543c11cced8f2244"
           }
         ],
         "current": {
-          "score": 6.9,
-          "date": "2026-09-29T00:58:00Z",
-          "commit": "092f3fc77f0e796519ac328c543c11cced8f2244"
+          "score": 6.8,
+          "date": "2026-11-24T05:18:18Z",
+          "commit": "4d246b3429f3ea44bb3a3193ef30d4497400f8ef"
         }
       },
       "qs-strict": {
@@ -2084,12 +2134,17 @@
             "score": 5.7,
             "date": "2026-04-27",
             "commit": "3e4cf2674fd19390500fef3ec5f30a28dca55f99"
+          },
+          {
+            "score": 5.4,
+            "date": "2026-06-22",
+            "commit": "3e4cf2674fd19390500fef3ec5f30a28dca55f99"
           }
         ],
         "current": {
-          "score": 5.4,
-          "date": "2026-06-22",
-          "commit": "3e4cf2674fd19390500fef3ec5f30a28dca55f99"
+          "score": 4.1,
+          "date": "2026-11-09",
+          "commit": "4b98ecfd39a342fbf8b909844a9ec13fe2fa8cc5"
         }
       },
       "cookies": {
@@ -2230,12 +2285,17 @@
             "score": 7.3,
             "date": "2026-09-01T07:53:18Z",
             "commit": "577bfbf00288166b5a069ff78cce60c26b81992f"
+          },
+          {
+            "score": 7.4,
+            "date": "2026-10-27T00:23:03Z",
+            "commit": "1e0227c67128dfcd0a7725c81beb4af3405a3419"
           }
         ],
         "current": {
-          "score": 7.4,
-          "date": "2026-10-27T00:23:03Z",
-          "commit": "1e0227c67128dfcd0a7725c81beb4af3405a3419"
+          "score": 7.3,
+          "date": "2026-11-24T05:16:52Z",
+          "commit": "f2e60f87e6ca10d0c6408fded671fdb7a5e212ac"
         }
       },
       "ssl-redirect": {
@@ -2596,11 +2656,16 @@
             "score": 6.4,
             "date": "2026-09-29T00:57:33Z",
             "commit": "500c84cec0c413380a22a16f2aea140341bab0c1"
+          },
+          {
+            "score": 7.3,
+            "date": "2026-10-27T00:23:27Z",
+            "commit": "9a73f9c1c0b7a17c84b7d68ac5212b11a272cd6a"
           }
         ],
         "current": {
-          "score": 7.3,
-          "date": "2026-10-27T00:23:27Z",
+          "score": 7.1,
+          "date": "2026-11-24T05:17:00Z",
           "commit": "9a73f9c1c0b7a17c84b7d68ac5212b11a272cd6a"
         }
       },
@@ -2675,12 +2740,17 @@
             "score": 5.5,
             "date": "2026-06-29",
             "commit": "f4bf1736f28a3e574430408c18779cf7fbaf3770"
+          },
+          {
+            "score": 5.4,
+            "date": "2026-09-28",
+            "commit": "f4bf1736f28a3e574430408c18779cf7fbaf3770"
           }
         ],
         "current": {
-          "score": 5.4,
-          "date": "2026-09-28",
-          "commit": "f4bf1736f28a3e574430408c18779cf7fbaf3770"
+          "score": 6.7,
+          "date": "2026-11-30",
+          "commit": "a493aad9561a69c44e90051fa4d75d4ad48aed7c"
         }
       },
       "basic-auth": {
@@ -2749,12 +2819,17 @@
             "score": 7.7,
             "date": "2026-09-29T00:58:08Z",
             "commit": "0ea09f3a01df2e87dabf9975d4ad27f1e7dd4e25"
+          },
+          {
+            "score": 7.1,
+            "date": "2026-10-27T00:24:24Z",
+            "commit": "301fe415bd5cf342f2c87ac37906c199a8f5800a"
           }
         ],
         "current": {
-          "score": 7.1,
-          "date": "2026-10-27T00:24:24Z",
-          "commit": "301fe415bd5cf342f2c87ac37906c199a8f5800a"
+          "score": 7.3,
+          "date": "2026-11-24T05:18:15Z",
+          "commit": "d7375e84e0cafbe46ddde2e07272d2bebba69472"
         }
       },
       "compressible": {
@@ -3667,11 +3742,16 @@
             "score": 7.2,
             "date": "2026-06-29T22:19:20Z",
             "commit": "3a1187ee21388efe46b916d4991589d595bcb26c"
+          },
+          {
+            "score": 7.1,
+            "date": "2026-09-01T00:36:17Z",
+            "commit": "3a1187ee21388efe46b916d4991589d595bcb26c"
           }
         ],
         "current": {
-          "score": 7.1,
-          "date": "2026-09-01T00:36:17Z",
+          "score": 6.9,
+          "date": "2026-11-24T05:17:39Z",
           "commit": "3a1187ee21388efe46b916d4991589d595bcb26c"
         }
       },
@@ -3914,11 +3994,16 @@
             "score": 7.4,
             "date": "2026-07-27T22:18:13Z",
             "commit": "814207e1f69eab337d82794c8f4e552805d02047"
+          },
+          {
+            "score": 7.3,
+            "date": "2026-10-27T00:26:00Z",
+            "commit": "814207e1f69eab337d82794c8f4e552805d02047"
           }
         ],
         "current": {
-          "score": 7.3,
-          "date": "2026-10-27T00:26:00Z",
+          "score": 7.2,
+          "date": "2026-11-24T05:19:04Z",
           "commit": "814207e1f69eab337d82794c8f4e552805d02047"
         }
       },
